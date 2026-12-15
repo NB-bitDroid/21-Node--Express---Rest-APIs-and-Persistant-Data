@@ -29,7 +29,7 @@ function validateStudentId(req, res, next){
     if(!Number.isInteger(id) || id < 1){
         return res.status(400).json({error: "Invalid student ID" });
     }
-    next()
+    next();
 }
 
 // ROUTE PARAMETERS:
